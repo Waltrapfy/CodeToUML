@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CodeToUML.Cli/CodeToUML.Cli.csproj" />
+  <Project Path="CodeToUML.Core/CodeToUML.Core.csproj" />
+  <Project Path="CodeToUML.Extractor.CSharp/CodeToUML.Extractor.CSharp.csproj" />
+</Solution>

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "K2j+GL7RN/U=",
+  "success": true,
+  "projectFilePath": "/home/david/Dokumente/GitHub/CodeToUML/CodeToUML.Cli/CodeToUML.Cli.csproj",
+  "expectedPackageFiles": [
+    "/home/david/.nuget/packages/microsoft.codeanalysis.analyzers/5.9.0/microsoft.codeanalysis.analyzers.5.9.0.nupkg.sha512",
+    "/home/david/.nuget/packages/microsoft.codeanalysis.common/5.12.0/microsoft.codeanalysis.common.5.12.0.nupkg.sha512",
+    "/home/david/.nuget/packages/microsoft.codeanalysis.csharp/5.12.0/microsoft.codeanalysis.csharp.5.12.0.nupkg.sha512"
+  ],
+  "logs": []
+}
