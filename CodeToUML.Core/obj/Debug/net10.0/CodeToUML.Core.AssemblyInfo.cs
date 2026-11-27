@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CodeToUML.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a6baf1f68552a866f1addc83a21bfd04592a2940")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f15884a77bdeb1a38febbbc8f17e7f8678694ed4")]
 [assembly: System.Reflection.AssemblyProductAttribute("CodeToUML.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CodeToUML.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
